@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniPolicy - University Policy Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">
+    🎓 AVANTHI
+    <span>INSTITUTE OF ENGINEERING & TECHNOLOGY</span>
+    <small>BHOGAPURAM, VIZIANAGARAM</small>
+</div>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <h1>Your University, Your Answers</h1>
+        <p>
+            Search university policies easily and get answers
+            to your questions in one place.
+        </p>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search university policies...">
+            <button onclick="searchPolicies()">Search</button>
+        </div>
+    </section>
+
+    <!-- Policies Section -->
+    <section class="policies" id="policies">
+        <h2>Explore University Policies</h2>
+        <p class="subtitle">Find important university information</p>
+
+        <div class="policy-container">
+
+            <div class="policy-card" data-keywords="attendance minimum percentage shortage">
+                <div class="card-icon">📅</div>
+                <h3>Attendance Policy</h3>
+                <p>Know about attendance requirements and rules.</p>
+                <button onclick="showPolicy('attendance')">Read More</button>
+            </div>
+
+            <div class="policy-card" data-keywords="exam examination semester marks">
+                <div class="card-icon">📚</div>
+                <h3>Examination Policy</h3>
+                <p>Learn about examination rules and regulations.</p>
+                <button onclick="showPolicy('exam')">Read More</button>
+            </div>
+
+            <div class="policy-card" data-keywords="fees payment tuition">
+                <div class="card-icon">💰</div>
+                <h3>Fee Policy</h3>
+                <p>Get information about fee payments and deadlines.</p>
+                <button onclick="showPolicy('fees')">Read More</button>
+            </div>
+
+            <div class="policy-card" data-keywords="scholarship financial aid">
+                <div class="card-icon">🏆</div>
+                <h3>Scholarship Policy</h3>
+                <p>Explore scholarship eligibility and information.</p>
+                <button onclick="showPolicy('scholarship')">Read More</button>
+            </div>
+
+            <div class="policy-card" data-keywords="hostel accommodation rules">
+                <div class="card-icon">🏠</div>
+                <h3>Hostel Policy</h3>
+                <p>Understand hostel rules and regulations.</p>
+                <button onclick="showPolicy('hostel')">Read More</button>
+            </div>
+
+            <div class="policy-card" data-keywords="leave absence permission">
+                <div class="card-icon">📝</div>
+                <h3>Leave Policy</h3>
+                <p>Know about leave applications and permissions.</p>
+                <button onclick="showPolicy('leave')">Read More</button>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="hidden">No matching policies found.</p>
+    </section>
+
+    <!-- Policy Details -->
+    <section class="details-section" id="details">
+        <h2 id="detailTitle">Policy Details</h2>
+        <p id="detailContent">Select a policy to view details.</p>
+    </section>
+
+    <!-- Question Answer Section -->
+    <section class="assistant" id="assistant">
+        <h2>Ask Your Question</h2>
+        <p>Have a question about university policies? Ask here!</p>
+
+        <div class="chat-box">
+            <input type="text" id="questionInput"
+                placeholder="Type your question here...">
+            <button onclick="askQuestion()">Ask</button>
+        </div>
+
+        <div id="answerBox" aria-live="polite">
+            Your answer will appear here.
+        </div>
+    </section>
+
+    <!-- Accessibility Section -->
+    <section class="accessibility" id="accessibility">
+        <h2>Accessibility Settings</h2>
+        <p>Customize the website for comfortable reading.</p>
+
+        <button onclick="changeFont(1)">A+ Increase Text</button>
+        <button onclick="changeFont(-1)">A- Decrease Text</button>
+        <button onclick="toggleContrast()">High Contrast</button>
+        <button onclick="resetAccessibility()">Reset</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 UniPolicy | University Policy Search & QA</p>
+        <p>Making University Information Accessible to Everyone.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

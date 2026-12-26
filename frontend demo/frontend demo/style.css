@@ -1,0 +1,406 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* PREMIUM GLOBAL DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #F5F6FC;
+    color: #172044;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+
+header {
+    background: #111B38;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    line-height: 1.4;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.logo small {
+    display: block;
+    font-size: 10px;
+    color: #AAB6D1;
+    letter-spacing: 1px;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #D5DCEF;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A995FF;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%, #5541A9 0%, transparent 35%),
+        linear-gradient(125deg, #111B38, #243D72);
+
+    color: white;
+    text-align: center;
+    padding: 105px 20px 115px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #C4CEE5;
+    font-size: 16px;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* SEARCH BAR */
+
+.search-box {
+    display: flex;
+    max-width: 620px;
+    margin: auto;
+    background: white;
+    padding: 7px;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.2);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 9px;
+    color: #172044;
+}
+
+button {
+    background: #7054E8;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #573ACB;
+    transform: translateY(-2px);
+}
+
+/* SECTION HEADINGS */
+
+.policies {
+    padding: 85px 7%;
+    text-align: center;
+}
+
+.policies h2,
+.assistant h2,
+.accessibility h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #172044;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    color: #788198;
+    margin-top: 8px;
+    font-size: 15px;
+}
+
+/* POLICY GRID */
+
+.policy-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* POLICY CARDS */
+
+.policy-card {
+    background: white;
+    padding: 32px 25px;
+    border: 1px solid #E9EAF2;
+    border-radius: 17px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(24,35,75,0.04);
+    transition: 0.3s;
+}
+
+.policy-card:hover {
+    transform: translateY(-8px);
+    border-color: #B7A9FF;
+    box-shadow: 0 15px 35px rgba(90,70,180,0.12);
+}
+
+.card-icon {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.policy-card h3 {
+    color: #172044;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.policy-card p {
+    color: #788198;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* POLICY DETAILS */
+
+.details-section {
+    background: white;
+    padding: 38px;
+    margin: 0 7% 75px;
+    border-radius: 16px;
+    border: 1px solid #E9EAF2;
+    box-shadow: 0 5px 20px rgba(24,35,75,0.04);
+}
+
+.details-section h2 {
+    color: #172044;
+    margin-bottom: 15px;
+}
+
+.details-section p {
+    color: #68738B;
+}
+
+/* QUESTION ANSWER */
+
+.assistant {
+    background: linear-gradient(120deg, #EAE7FF, #EAF1FF);
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.assistant h2 {
+    color: #172044;
+}
+
+.assistant p {
+    color: #68738B;
+    margin: 12px 0 28px;
+}
+
+.chat-box {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 8px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(40,40,100,0.08);
+}
+
+.chat-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 14px;
+    font-size: 15px;
+}
+
+#answerBox {
+    background: white;
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    color: #35415D;
+    min-height: 75px;
+    border: 1px solid #E7E8F2;
+    box-shadow: 0 5px 20px rgba(40,40,100,0.05);
+}
+
+/* ACCESSIBILITY */
+
+.accessibility {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.accessibility p {
+    color: #788198;
+    margin: 12px 0 25px;
+}
+
+.accessibility button {
+    margin: 6px;
+}
+
+/* HIGH CONTRAST */
+
+.high-contrast {
+    background: #000 !important;
+    color: #FFFF00 !important;
+}
+
+.high-contrast header,
+.high-contrast footer,
+.high-contrast .policy-card,
+.high-contrast .details-section,
+.high-contrast #answerBox {
+    background: #000 !important;
+    color: #FFFF00 !important;
+    border: 2px solid #FFFF00;
+}
+
+.high-contrast h1,
+.high-contrast h2,
+.high-contrast h3,
+.high-contrast p,
+.high-contrast a {
+    color: #FFFF00 !important;
+}
+
+/* KEYBOARD FOCUS */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #F0A500;
+    outline-offset: 4px;
+}
+
+/* HIDDEN */
+
+.hidden {
+    display: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111B38;
+    color: #D5DCEF;
+    text-align: center;
+    padding: 35px 20px;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .policy-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .policy-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .chat-box {
+        flex-wrap: wrap;
+    }
+
+    .chat-box input {
+        flex-basis: 100%;
+    }
+
+    .policies h2,
+    .assistant h2,
+    .accessibility h2 {
+        font-size: 25px;
+    }
+
+}
